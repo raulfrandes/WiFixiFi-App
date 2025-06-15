@@ -77,12 +77,13 @@ def get_wifi_metrics(wifi_interface):
 def get_iperf_metrics(iperf_path, server, port, bandwidth):
     logger.info(f"Running iPerf3 test against {server}:{port}...")
     command = [iperf_path, '-c', server, '-p', str(port), '-u', '-b', bandwidth, '-t', '2', '-J']
+    requested_bw_mbps = float(bandwidth.strip('M'))
     try:
         result = subprocess.run(command, capture_output=True, text=True, timeout=10, shell=False, check=False)
         json_output = json.loads(result.stdout)
         if 'error' in json_output:
             logger.warning(f"iPerf3 server error: {json_output['error']}")
-            return {"throughput_mbps": 0.0, "jitter_ms": 0.0, "packet_loss_percent": 100.0, "bandwidth_utilization_percent": 0.0}
+            return {"throughput_mbps": 0.0, "jitter_ms": 0.0, "packet_loss_percent": 100.0, "bandwidth_utilization_percent": 0.0, "requested_bandwidth_mbps": requested_bw_mbps}
         
         summary = json_output.get('end', {}).get('sum_received', {})
         throughput_mbps = summary.get('bits_per_second', 0) / 1_000_000
@@ -94,11 +95,12 @@ def get_iperf_metrics(iperf_path, server, port, bandwidth):
             "throughput_mbps": round(throughput_mbps, 2),
             "jitter_ms": round(summary.get('jitter_ms', 0), 2),
             "packet_loss_percent": round(summary.get('lost_percent', 100), 2),
-            "bandwidth_utilization_percent": round(bandwidth_utilization, 2)
+            "bandwidth_utilization_percent": round(bandwidth_utilization, 2),
+            "requested_bandwidth_mbps": requested_bw_mbps
         }
     except Exception as e:
         logger.error(f"Error in get_iperf_metrics: {e}", exc_info=True)
-        return {"throughput_mbps": -1.0, "jitter_ms": -1.0, "packet_loss_percent": -1.0, "bandwidth_utilization_percent": -1.0}
+        return {"throughput_mbps": -1.0, "jitter_ms": -1.0, "packet_loss_percent": -1.0, "bandwidth_utilization_percent": -1.0, "requested_bandwidth_mbps": requested_bw_mbps}
 
 def get_capture_metrics(interface_name, tshark_path):
     logger.info(f"Starting packet capture on interface '{interface_name}'...")

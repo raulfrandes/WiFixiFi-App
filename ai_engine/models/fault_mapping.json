@@ -1,0 +1,1 @@
+{"normal": 0, "degrade": 1, "interfere": 2, "bottleneck": 3, "loss": 4, "latency": 5, "congestion": 6, "overlap": 7}
