@@ -1,0 +1,6 @@
+requests
+pyshark
+pywifi
+psutil
+comtypes
+Flask
