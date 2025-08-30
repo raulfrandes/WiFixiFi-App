@@ -1,0 +1,40 @@
+.app-header {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 0 30px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left, .header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header-left {
+  flex: 1;
+}
+.header-right {
+  flex: 1;
+  justify-content: flex-end;
+}
+.header-center {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  height: 30px;
+}
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.icon-placeholder {
+  font-size: 1.5rem;
+  opacity: 0.7;
+}

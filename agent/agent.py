@@ -28,6 +28,18 @@ def freq_to_channel(freq_khz):
         return 0
     except: return 0
 
+def freq_to_band(freq_khz):
+    """Converts a frequency in KHz to a Wi-Fi band string."""
+    try:
+        freq_mhz = int(freq_khz) / 1000
+        if 2412 <= freq_mhz <= 2484:
+            return "2.4GHz"
+        elif 5180 <= freq_mhz <= 5885:
+            return "5GHz"
+        return "Unknown"
+    except:
+        return "Unknown"
+
 def get_wifi_link_speed():
     """Gets the theoretical link speed from netsh."""
     try:
@@ -51,14 +63,19 @@ def get_wifi_metrics(wifi_interface):
             signal_line = re.search(r"Signal\s+:\s+(\d+)%", cmd_output)
             if signal_line: snr_db = int(signal_line.group(1)) / 2
         except Exception:
-            return {"signal_strength_dbm": -100, "snr_db": 0, "channel_density_percent": 0.0}
-        if not current_ssid: return {"signal_strength_dbm": -100, "snr_db": 0, "channel_density_percent": 0.0}
+            return {"signal_strength_dbm": -100, "snr_db": 0, "channel_density_percent": 0.0, "band": "Unknown"}
+        if not current_ssid: return {"signal_strength_dbm": -100, "snr_db": 0, "channel_density_percent": 0.0, "band": "Unknown"}
 
         wifi_interface.scan()
         time.sleep(2)
         scan_results = wifi_interface.scan_results()
         current_profile = next((p for p in scan_results if p.ssid == current_ssid), None)
-        if not current_profile: return {"signal_strength_dbm": -100, "snr_db": snr_db, "channel_density_percent": 0.0}
+
+        current_band = "Unknown"
+        if current_profile:
+            current_band = freq_to_band(current_profile.freq)
+        else:
+            return {"signal_strength_dbm": -100, "snr_db": snr_db, "channel_density_percent": 0.0, "band": current_band}
 
         signal_strength_dbm = current_profile.signal
         
@@ -69,10 +86,15 @@ def get_wifi_metrics(wifi_interface):
         current_channel = freq_to_channel(current_profile.freq)
         channel_density_percent = (channel_ap_count[current_channel] / total_aps) * 100 if total_aps > 0 else 0
         
-        return {"signal_strength_dbm": signal_strength_dbm, "snr_db": snr_db, "channel_density_percent": round(channel_density_percent, 2)}
+        return {
+            "signal_strength_dbm": signal_strength_dbm, 
+            "snr_db": snr_db, 
+            "channel_density_percent": round(channel_density_percent, 2),
+            "band": current_band
+        }
     except Exception as e:
         logger.error(f"Error in get_wifi_metrics: {e}", exc_info=True)
-        return {"signal_strength_dbm": -100, "snr_db": 0, "channel_density_percent": 0.0}
+        return {"signal_strength_dbm": -100, "snr_db": 0, "channel_density_percent": 0.0, "band": "Unknown"}
 
 def get_iperf_metrics(iperf_path, server, port, bandwidth):
     logger.info(f"Running iPerf3 test against {server}:{port}...")
@@ -133,14 +155,33 @@ def get_capture_metrics(interface_name, tshark_path):
     except Exception as e:
         logger.error(f"An error occurred during packet capture: {e}", exc_info=True)
         return {"retransmission_rate_percent": -1.0, "latency_ms": -1.0, "inter_packet_arrival_ms": -1.0}
+    
+def login_and_get_token(base_url, username, password):
+    login_url = f"{base_url}/Auth/login"
+    try:
+        register_url = f"{base_url}/Auth/register"
+        register_payload = {"username": username, "email": f"{username}@example.com", "password": password}
+        requests.post(register_url, json=register_payload, timeout=5, verify=False)
+
+        login_payload = {"username": username, "password": password}
+        response = requests.post(login_url, json=login_payload, timeout=5, verify=False)
+        response.raise_for_status()
+        token = response.json()["token"]
+        logger.info("Successfully logged in and retrieved auth token.")
+        return token
+    except Exception as e:
+        logger.error(f"Fatal error during authentication: {e}")
+        return None
 
 def main():
     logger.info("--- Starting WiFixiFi Agent ---")
     config = configparser.ConfigParser()
     config.read('config.ini')
     
-    api_url = f"{config['API']['base_url']}/data/ingest"
-    user_id = config['API']['user_id']
+    api_base_url = config['API']['base_url']
+    username = config['API']['username']
+    password = config['API']['password']
+
     interval = int(config['AGENT']['collection_interval_seconds'])
     iperf_path = config['AGENT']['iperf_path']
     iperf_server = config['AGENT']['iperf_server']
@@ -150,6 +191,12 @@ def main():
     capture_interface = config['AGENT']['capture_interface_name']
     
     logger.info("Configuration loaded successfully.")
+
+    token = login_and_get_token(api_base_url, username, password)
+    if not token:
+        logger.error("Could not authenticate. Exiting agent.")
+        return
+    auth_headers = {"Authorization": f"Bearer {token}"}
 
     iface = None
     try:
@@ -168,7 +215,6 @@ def main():
             capture_data = get_capture_metrics(capture_interface, tshark_path)
             
             payload = {
-                "userId": user_id,
                 "timestamp": time.time(),
                 **wifi_data,
                 **iperf_data,
@@ -177,8 +223,9 @@ def main():
             logger.info(f"Collected payload: {json.dumps(payload, indent=2)}")
             
             try:
-                logger.info(f"Sending data to {api_url}...")
-                response = requests.post(api_url, json=payload, timeout=10)
+                ingest_url = f"{api_base_url}/Data/ingest"
+                logger.info(f"Sending data to {ingest_url}...")
+                response = requests.post(ingest_url, json=payload, headers=auth_headers, timeout=10, verify=False)
                 logger.info(f"Data sent. Server responded with: {response.status_code}")
             except requests.exceptions.RequestException as e:
                 logger.error(f"Could not send data to backend. Is it running? Error: {e}")

@@ -235,6 +235,31 @@ def explain_root_cause(gnn_data, prediction_idx):
     except Exception as e:
         logging.error(f"An error occurred during SHAP explanation: {e}", exc_info=True)
         return {"error": "Could not generate SHAP explanation."}
+    
+def determine_action_parameters(action_name, latest_kpi_data):
+    """
+    Determines specific parameters for a given action based on rules.
+    """
+    params = {}
+    if action_name == 'Change_WiFi_Channel':
+        band = latest_kpi_data.get('Band', '2.4GHz')
+        params['band'] = band
+
+        if band == '2.4GHz':
+            good_channels = [1, 6, 11]
+            params['channel'] = 6 
+        elif band == '5GHz':
+            params['channel'] = 36
+        
+        return params
+
+    elif action_name == 'Adjust_Channel_Width':
+        band = latest_kpi_data.get('Band', '2.4GHz')
+        params['band'] = band
+        params['width'] = '20MHz'
+        return params
+
+    return None
 
 # Flask App Initialization
 app = Flask(__name__)
@@ -262,7 +287,7 @@ def diagnose():
     predicted_index = np.argmax(prediction_probabilities, axis=1)[0]
     predicted_fault = MODELS["fault_mapping"].get(predicted_index, "Unknown")
     
-    if predicted_fault == "Normal":
+    if predicted_fault == "normal":
         return jsonify({"status": "diagnosis_complete", "predicted_fault": predicted_fault, "confidence": float(np.max(prediction_probabilities))})
     else:
         lime_explanation = explain_fault_detection(processed_data_for_fault_detector.squeeze(0), predicted_index)
@@ -273,8 +298,10 @@ def diagnose():
         rca_explanation = explain_root_cause(gnn_input_data, rca_prediction_idx) if rca_prediction_idx != -1 else None
         
         recommended_action = predict_remediation(predicted_fault, root_cause, sequence_to_process[-1])
+
+        action_params = determine_action_parameters(recommended_action, sequence_to_process[-1])
         
-        return jsonify({
+        response_data = {
             "status": "diagnosis_complete",
             "predicted_fault": predicted_fault,
             "fault_explanation": lime_explanation,
@@ -282,7 +309,11 @@ def diagnose():
             "rca_explanation": rca_explanation,
             "recommended_action": recommended_action,
             "confidence": float(np.max(prediction_probabilities))
-        })
+        }
+        if action_params:
+            response_data["action_parameters"] = action_params
+            
+        return jsonify(response_data)
 
 if __name__ == '__main__':
     load_models()

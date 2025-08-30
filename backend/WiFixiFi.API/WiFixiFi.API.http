@@ -1,0 +1,6 @@
+@WiFixiFi.API_HostAddress = http://localhost:5068
+
+GET {{WiFixiFi.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

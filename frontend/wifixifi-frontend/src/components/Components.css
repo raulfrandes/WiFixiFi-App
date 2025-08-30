@@ -1,0 +1,198 @@
+.status-panel {
+  padding: 12px 24px; /* Slightly more padding */
+  border-radius: 12px; /* A more modern border-radius */
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  margin-bottom: 24px; /* Add margin to separate from grid */
+}
+
+.status-panel.status-normal {
+  background-color: rgba(46, 204, 113, 0.1); /* Lowered opacity for a more "faded" look */
+  border-color: rgba(46, 204, 113, 0.3);
+  color: #1a8b5b; /* Darker green text for better readability */
+  box-shadow: inset 0 0 10px rgba(46, 204, 113, 0.1); /* Subtle inner glow */
+}
+
+.status-panel.status-fault {
+  background-color: rgba(231, 76, 60, 0.1); /* Lowered opacity */
+  border-color: rgba(231, 76, 60, 0.3);
+  color: #b3382c; /* Darker red text */
+  box-shadow: inset 0 0 10px rgba(231, 76, 60, 0.1); /* Subtle inner glow */
+  cursor: pointer;
+}
+
+.status-panel.status-fault:hover {
+  background-color: rgba(231, 76, 60, 0.15); /* Slightly stronger hover */
+  border-color: rgba(231, 76, 60, 0.4);
+}
+
+.dashboard-title {
+  text-align: left;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: 300;
+  color: var(--text-color);
+}
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px; /* A little more space between cards */
+}
+.kpi-chart-wrapper {
+  background-color: var(--panel-color);
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.kpi-chart-wrapper h3 {
+  margin-top: 0;
+  text-align: left;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.diagnostic-panel-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.diagnostic-panel {
+  background-color: var(--panel-color);
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+.diagnostic-header {
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+}
+.diagnostic-header h2 {
+  margin: 0;
+  color: var(--primary-color);
+}
+.close-button {
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #95a5a6;
+  line-height: 1;
+}
+.diagnostic-content {
+  padding: 25px;
+  flex-grow: 1;
+  overflow-y: auto;
+  text-align: left;
+}
+.diagnostic-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 25px;
+  border-top: 1px solid var(--border-color);
+  background-color: #f9fafb;
+}
+.nav-button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 1px solid var(--primary-color);
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.nav-button:hover {
+  filter: brightness(110%);
+}
+.nav-button:disabled {
+  border-color: #bdc3c7;
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+.nav-button.secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+
+.xai-chart-container {
+  font-size: 0.9rem;
+}
+
+.healing-step h4 {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+.healing-step .reason {
+  background-color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 5px solid var(--amber-status);
+  margin: 20px 0;
+}
+
+.healing-step {
+  text-align: center;
+  padding: 1rem;
+}
+
+.healing-icon {
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.healing-step h3 {
+  margin-top: 0;
+  font-size: 1.75rem;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.healing-description {
+  font-size: 1rem;
+  color: #6c757d;
+  max-width: 500px;
+  margin: 0 auto 1.5rem;
+}
+
+.healing-step .reason {
+  font-size: 0.9rem;
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 5px solid var(--amber-status);
+  margin: 2rem 0;
+  text-align: left;
+  color: #555;
+}
+
+.healing-step .nav-button {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,507 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Licenta\\WiFixiFi_Project\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\background\\diagnosistaskqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\background\\diagnosistaskqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\diagnosticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\diagnosticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\dtos\\diagnosisalertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\dtos\\diagnosisalertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\controllers\\healingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\controllers\\healingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\dtos\\kpidatadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\dtos\\kpidatadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\dtos\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\dtos\\serviceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\hubs\\diagnosticshub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\hubs\\diagnosticshub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\healing\\changewifichannelaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\healing\\changewifichannelaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\healing\\rebootrouteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\healing\\rebootrouteraction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\controllers\\diagnosticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\controllers\\diagnosticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\dtos\\kpirecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\dtos\\kpirecorddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\auth\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\auth\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\models\\kpirecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\models\\kpirecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\models\\diagnosisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\models\\diagnosisresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\healing\\healingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\healing\\healingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\repositories\\diagnosisresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\repositories\\diagnosisresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\repositories\\idiagnosisresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\repositories\\idiagnosisresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\dtos\\healingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\dtos\\healingrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\healing\\ihealingaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\healing\\ihealingaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\auth\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\auth\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\auth\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\auth\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\auth\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\auth\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|d:\\licenta\\wifixifi_project\\backend\\wifixifi.api\\services\\background\\queueddiagnosishostedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD97ADC0-739E-4B59-81CA-6CE07F02699E}|WiFixiFi.API\\WiFixiFi.API.csproj|solutionrelative:wifixifi.api\\services\\background\\queueddiagnosishostedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiagnosticsService.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\DiagnosticsService.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\DiagnosticsService.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\DiagnosticsService.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\DiagnosticsService.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAIwGYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:14:32.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KpiDataDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\KpiDataDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Dtos\\KpiDataDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\KpiDataDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Dtos\\KpiDataDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:30:34.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HealingController.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\HealingController.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Controllers\\HealingController.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\HealingController.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Controllers\\HealingController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:28:10.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DiagnosisAlertDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\DiagnosisAlertDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Dtos\\DiagnosisAlertDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\DiagnosisAlertDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Dtos\\DiagnosisAlertDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T22:03:35.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\appsettings.json",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\appsettings.json",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\appsettings.json",
+              "RelativeToolTip": "WiFixiFi.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-15T14:13:46.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RebootRouterAction.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\RebootRouterAction.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\Healing\\RebootRouterAction.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\RebootRouterAction.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\Healing\\RebootRouterAction.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:06:49.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DiagnosisTaskQueue.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Background\\DiagnosisTaskQueue.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\Background\\DiagnosisTaskQueue.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Background\\DiagnosisTaskQueue.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\Background\\DiagnosisTaskQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:10:33.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceResponse.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\ServiceResponse.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Dtos\\ServiceResponse.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\ServiceResponse.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Dtos\\ServiceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T16:37:54.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DiagnosticsHub.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Hubs\\DiagnosticsHub.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Hubs\\DiagnosticsHub.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Hubs\\DiagnosticsHub.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Hubs\\DiagnosticsHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:11:12.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataController.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\DataController.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Controllers\\DataController.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\DataController.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Controllers\\DataController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:32:38.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Program.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Program.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Program.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Program.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAiwHUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:03:57.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChangeWifiChannelAction.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\ChangeWifiChannelAction.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\Healing\\ChangeWifiChannelAction.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\ChangeWifiChannelAction.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\Healing\\ChangeWifiChannelAction.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAiwE0AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:26:01.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DiagnosticsController.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\DiagnosticsController.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Controllers\\DiagnosticsController.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\DiagnosticsController.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Controllers\\DiagnosticsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:00:11.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\TokenService.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Auth\\TokenService.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\TokenService.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Auth\\TokenService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:02:49.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "KpiRecordDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\KpiRecordDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Dtos\\KpiRecordDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\KpiRecordDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Dtos\\KpiRecordDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T22:02:47.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "KpiRecord.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Models\\KpiRecord.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Models\\KpiRecord.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Models\\KpiRecord.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Models\\KpiRecord.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:06:40.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:05:10.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DiagnosisResult.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Models\\DiagnosisResult.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Models\\DiagnosisResult.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Models\\DiagnosisResult.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Models\\DiagnosisResult.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwCMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:11:54.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HealingService.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\HealingService.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\Healing\\HealingService.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\HealingService.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\Healing\\HealingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:48:05.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DiagnosisResultRepository.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Repositories\\DiagnosisResultRepository.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Repositories\\DiagnosisResultRepository.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Repositories\\DiagnosisResultRepository.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Repositories\\DiagnosisResultRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwDAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:12:07.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IDiagnosisResultRepository.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Repositories\\IDiagnosisResultRepository.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Repositories\\IDiagnosisResultRepository.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Repositories\\IDiagnosisResultRepository.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Repositories\\IDiagnosisResultRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T15:10:54.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HealingRequestDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\HealingRequestDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Dtos\\HealingRequestDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Dtos\\HealingRequestDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Dtos\\HealingRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:27:46.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T16:22:47.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Auth\\Dtos\\RegisterDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Auth\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T17:36:23.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IHealingAction.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\IHealingAction.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\Healing\\IHealingAction.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Healing\\IHealingAction.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\Healing\\IHealingAction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:47:29.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Auth\\Dtos\\LoginDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Auth\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T17:36:57.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Auth\\Dtos\\UserDto.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Auth\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Auth\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T17:37:20.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "QueuedDiagnosisHostedService.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Background\\QueuedDiagnosisHostedService.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Services\\Background\\QueuedDiagnosisHostedService.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Services\\Background\\QueuedDiagnosisHostedService.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Services\\Background\\QueuedDiagnosisHostedService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwCYAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T18:11:34.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WiFixiFi.API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Licenta\\WiFixiFi_Project\\backend\\WiFixiFi.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WiFixiFi.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T14:13:15.644Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
